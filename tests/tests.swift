@@ -30,7 +30,7 @@ class ExampleTests: TestItXCTestCase {
             //.ExternalId("ext-123")
             //.Name("Example1")
             .Description("ok test example")
-            .WorkItems(["2689"])
+            .WorkItems(["2689", "2690"])
             // autotest links
             .Links([LinkEntity(title: "TestLink", url: "https://test.com",
                 description: "TestDescription", type: LinkEntityType.related)])
@@ -53,6 +53,7 @@ class ExampleTests: TestItXCTestCase {
             //.ExternalId("ext-321")
             //.Name("Example2")
             .Description("failed test example")
+            .WorkItems(["123", "321"])
             .Parameters(["version": "1.0", "env": "staging"])
             .build(self)
         
